@@ -23,11 +23,6 @@ api_stand_tests/
 │── create_user_test.py # Suite principal de pruebas
 │── conftest.py # Fixtures reutilizables
 
-yaml
-Copiar código
-
----
-
 ## 🚦 ¿Qué validan las pruebas?
 
 ### ✔ Casos positivos
@@ -53,11 +48,8 @@ Cada caso valida:
 ## ▶️ Cómo ejecutar las pruebas
 
 ### 1. Instalar dependencias
-```bash
 pip install pytest requests
 2. Ejecutar la suite
-bash
-Copiar código
 pytest
 
 ## 📌 Propósito del proyecto
